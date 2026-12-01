@@ -24,6 +24,6 @@ Postęp zapisuje się automatycznie w pamięci przeglądarki (`localStorage`) na
 
 ## Informacja o przekazanym źródle
 
-`index.html` zawiera kod przekazany do tego repozytorium bez zmian. W środku kodu `S.v=3` jest identyfikatorem formatu zapisu; nie jest to osobna etykieta wydania aplikacji.
+`index.html` zawiera kod przekazany do tego repozytorium z poprawką błędu składni. W środku kodu `S.v=3` jest identyfikatorem formatu zapisu; nie jest to osobna etykieta wydania aplikacji.
 
-Kontrola składni wykryła błąd JavaScript w funkcji `rock()` przy wyrażeniu `x+s.1` (w oryginalnym pliku około linii 636; prawdopodobnie miało być `x+s*.1`). W tej postaci przeglądarka nie uruchomi skryptu, dopóki błąd nie zostanie poprawiony. Błąd pozostawiono bez zmian, aby zachować otrzymany kod źródłowy.
+Błąd składni JavaScript w funkcji `rock()` został poprawiony w commicie `8a5ae96367625f0bb4c6820ecfce073fe41adefb`: wyrażenie `x+s.1` zastąpiono przez `x+s*.1`. Sprawdzono wyłącznie składnię JavaScript; pełna gra nie została przetestowana.
